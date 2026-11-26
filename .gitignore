@@ -1,10 +1,15 @@
-#Data
+# Data
 *csv
 *xlsx
+*.parquet
 
-#UV
+# UV
 .python-version
 uv.lock
 
 # Cache
 *__pycache__
+*.DS_Store
+
+# Creds
+.env
