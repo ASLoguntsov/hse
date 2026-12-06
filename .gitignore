@@ -5,3 +5,10 @@
 #UV
 .python-version
 uv.lock
+
+# macOS
+.DS_Store
+
+# Другие предметы: живут в своих ветках (ml, econometrics)
+hw2/
+hw3/
